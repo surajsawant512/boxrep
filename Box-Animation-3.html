@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+            body{
+            margin: 0;
+            padding: 0;
+
+            
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            position: relative;
+
+            animation-name: lefttoright;
+            animation-duration: 5s;
+            animation-iteration-count: 1;
+            animation-timing-function: linear;
+            animation-direction: normal;
+            left: 225px;
+            top: 225px;
+            
+            
+
+
+        }
+
+
+        @keyframes lefttoright{
+            0%{
+                left: 0;
+                top: 0;
+
+                /* top: 225px;
+                left: 225px; */
+
+            }
+
+            20%{
+                top: 0;
+                left: 500px;
+            }
+
+            40%{
+                top: 500px;
+                left: 500px;
+
+            }
+
+            60%{
+
+                top: 500px;
+                left: 0;
+                
+            }
+
+            80%{
+
+                top: 0;
+                left: 0;
+            }
+            100%{
+                top: 225px;
+                left: 225px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box"></div>
+    
+</body>
+</html>
